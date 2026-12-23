@@ -9,15 +9,6 @@ rayon = "1.11.0"
 regex = "1.12.2"
 serde = { version = "1.0.228", features = ["derive"] }
 serde_json = "1.0.149"
-rusqlite = { version = "0.38.0", features = ["bundled"] }
+rusqlite = { version = "0.40.2", features = ["bundled"] }
 toml = "1.0.3"
 csv = "1.4.0"
-
-[lib]
-crate-type = ["lib"]
-
-[[bin]]
-name = "data_ingress"
-
-[[bin]]
-name = "frontend"

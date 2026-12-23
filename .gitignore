@@ -1,0 +1,14 @@
+debug
+target
+
+*.autosave~
+*.dia~
+*.csv
+*.db
+*.json
+
+**/*.rs.bk
+
+*.pdb
+
+**/mutants.out*/
